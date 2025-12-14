@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HELLO </title>
+        <link rel="stylesheet" href="{{asset('css/style.css')}}">
+    </head>
+    <body>
+        <form method="post" action="/search_tuteur">
+            <fielset>Mon formulaire</fielset>
+            {% if result  is defined %}
+                <p>{{result}}</p>
+            {% endif %}
+            <div>
+                <label>Nom</label>
+                <input type="text" name="nom" placeholder="entrer le nom">
+            </div>
+        </form>
+    </body>
+</html>

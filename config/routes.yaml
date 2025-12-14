@@ -9,3 +9,9 @@
 
 controllers:
     resource: routing.controllers
+
+calcul:
+    path: /calcul/{id}
+    controller: App\Controller\MainController::indexter
+    requirements:
+        id: 100|[0-9]{1,2}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            {% block title %}
+            {% endblock %}
+        </title>
+        {% block stylesheets %}
+            <link rel="stylesheet" href="{{ asset('css/base.css') }}">
+        {% endblock %}
+
+        {% block javascript %}
+        {% endblock %}
+    </head>
+    <body>
+        <nav>
+            <div class="logo">
+                <img src="{{asset('images/logo.png')}}">
+                <span>MyWebSite</span>
+            </div>
+            <ul class= "nav_links">
+                <li> <a href=#> Tuteurs </a> </li>
+                <li><a href=#>  Etudiants </a> </li>
+                <li> <a href=#> Sujets </a> </li>
+            </ul>
+        </nav>
+        {% block body %}
+        {% endblock %}
+    </body>
+</html>

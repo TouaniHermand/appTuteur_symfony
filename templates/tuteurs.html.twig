@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HELLO </title>
+    </head>
+    <body>
+        <h1>Liste des Tuteurs</h1>
+        <ul>
+        {% for tuteur in tuteurs %}
+            <li>{{tuteur.nom}} {{tuteur.prenom}}</li>
+        {% endfor %}
+        </ul>
+    </body>
+</html>
